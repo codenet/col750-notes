@@ -70,7 +70,7 @@ be true.
 
 $(p \lor q) \rightarrow p$ is satisfiable but not valid.
 
-$\phi$ is satisfiable iff $\lnot \phi$ is valid.
+$\phi$ is unsatisfiable iff $\lnot \phi$ is valid.
 
 Normal forms
 * Conjunctive normal form (CNF)
